@@ -29,4 +29,3 @@ console.log(`Carrinho do cliente:`)
 console.log(cust.carrinho)
 const pedido = new Pedido(cust, cust.carrinho)
 console.log(`Valor total do pedido: ${pedido.calcularTotal()}`)
-2
